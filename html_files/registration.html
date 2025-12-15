@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CCIS 2026 – Registration</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+  // Load Slider from external file
+  fetch("./socialmedia.html")
+    .then(res => res.text())
+    .then(data => {
+      document.getElementById("socialmedia").innerHTML = data;
+
+      // ⭐ Now initialize slider AFTER it is added to DOM
+      initializeSlider();
+    });
+
+  function initializeSlider() {
+    const slides = document.querySelectorAll(".slide");
+    let index = 0;
+
+    setInterval(() => {
+      slides.forEach((s, i) => {
+        s.style.display = i === index ? "block" : "none";
+      });
+      index = (index + 1) % slides.length;
+    }, 3000);
+  }
+</script>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="../styles/styles.css" />
+  </head>
+  <body class="bg-white text-gray-800">
+    <div id="navbar"></div>
+    <div id="socialmedia"></div>
+
+    <div
+      class="px-4 py-16 max-w-7xl mx-auto text-gray-800 animate-on-scroll opacity-0 translate-y-8"
+    >
+      <h1 class="text-4xl font-bold text-center mb-2">Registration</h1>
+      <div
+        class="h-1 bg-gradient-to-r from-pink-500 via-purple-500 to-indigo-500 w-32 mx-auto mb-8 rounded"
+      ></div>
+
+      <div class="text-center mb-8">
+        <a
+          href="https://gla.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-blue-600 font-semibold hover:underline"
+        >
+          Click Here for Official Link
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 mb-16">
+        <div>
+          <h2 class="text-2xl font-bold mb-4 text-center lg:text-left">
+            Registration Fees
+          </h2>
+          <div class="overflow-x-auto">
+            <table
+              class="min-w-full border border-gray-300 rounded-lg shadow-lg overflow-hidden text-sm"
+            >
+              <thead
+                class="bg-gradient-to-r from-blue-400 to-purple-500 text-white"
+              >
+                <tr>
+                  <th class="px-4 py-2 border border-gray-300 text-left">
+                    Participants
+                  </th>
+                  <th class="px-4 py-2 border border-gray-300 text-left">
+                    Fees
+                  </th>
+                </tr>
+              </thead>
+              <tbody class="bg-white divide-y divide-gray-200">
+                <tr class="hover:bg-blue-50 transition-colors">
+                  <td class="px-4 py-2 text-gray-800 border border-gray-300">
+                    Non-IEEE Professional
+                  </td>
+                  <td class="px-4 py-2 text-gray-800 border border-gray-300">
+                    ₹ 8500.00
+                  </td>
+                </tr>
+                <tr class="hover:bg-blue-50 transition-colors">
+                  <td class="px-4 py-2 text-gray-800 border border-gray-300">
+                    IEEE Professional Members
+                  </td>
+                  <td class="px-4 py-2 text-gray-800 border border-gray-300">
+                    ₹ 7000.00
+                  </td>
+                </tr>
+                <tr class="hover:bg-blue-50 transition-colors">
+                  <td class="px-4 py-2 text-gray-800 border border-gray-300">
+                    Non-IEEE Students
+                  </td>
+                  <td class="px-4 py-2 text-gray-800 border border-gray-300">
+                    ₹ 6500.00
+                  </td>
+                </tr>
+                <tr class="hover:bg-blue-50 transition-colors">
+                  <td class="px-4 py-2 text-gray-800 border border-gray-300">
+                    IEEE Student Members
+                  </td>
+                  <td class="px-4 py-2 text-gray-800 border border-gray-300">
+                    ₹ 5000.00
+                  </td>
+                </tr>
+                <tr class="hover:bg-blue-50 transition-colors">
+                  <td class="px-4 py-2 text-gray-800 border border-gray-300">
+                    IEEE Industry Participants
+                  </td>
+                  <td class="px-4 py-2 text-gray-800 border border-gray-300">
+                    ₹ 9000.00
+                  </td>
+                </tr>
+                <tr class="hover:bg-blue-50 transition-colors">
+                  <td class="px-4 py-2 text-gray-800 border border-gray-300">
+                    Non-IEEE Industry Participants
+                  </td>
+                  <td class="px-4 py-2 text-gray-800 border border-gray-300">
+                    ₹ 11000.00
+                  </td>
+                </tr>
+                <tr class="hover:bg-blue-50 transition-colors">
+                  <td class="px-4 py-2 text-gray-800 border border-gray-300">
+                    Non-IEEE Foreign Participants
+                  </td>
+                  <td class="px-4 py-2 text-gray-800 border border-gray-300">
+                    $ 250
+                  </td>
+                </tr>
+                <tr class="hover:bg-blue-50 transition-colors">
+                  <td class="px-4 py-2 text-gray-800 border border-gray-300">
+                    IEEE Foreign Participants
+                  </td>
+                  <td class="px-4 py-2 text-gray-800 border border-gray-300">
+                    $ 200
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- detail -->
+        <div>
+          <h2 class="text-2xl font-bold mb-4 text-center lg:text-left">
+            Bank Details
+          </h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <!-- acc. name -->
+            <div
+              class="flex items-start bg-white rounded-xl shadow-md p-4 border-l-4 border-purple-500 hover:shadow-lg transition duration-300"
+            >
+              <div class="text-purple-600 text-lg mr-3 mt-1">
+                <i class="fa-solid fa-user"></i>
+              </div>
+              <div>
+                <h4 class="text-base font-semibold text-gray-800">
+                  Name of Account
+                </h4>
+                <p class="text-sm text-gray-600">
+                  GLAU, Conference &amp; Workshop A/c
+                </p>
+              </div>
+            </div>
+
+            <!-- no. -->
+            <div
+              class="flex items-start bg-white rounded-xl shadow-md p-4 border-l-4 border-purple-500 hover:shadow-lg transition duration-300"
+            >
+              <div class="text-purple-600 text-lg mr-3 mt-1">
+                <i class="fa-solid fa-hashtag"></i>
+              </div>
+              <div>
+                <h4 class="text-base font-semibold text-gray-800">
+                  Account No.
+                </h4>
+                <p class="text-sm text-gray-600">199901000018885</p>
+              </div>
+            </div>
+
+            <!-- bank name -->
+            <div
+              class="flex items-start bg-white rounded-xl shadow-md p-4 border-l-4 border-purple-500 hover:shadow-lg transition duration-300"
+            >
+              <div class="text-purple-600 text-lg mr-3 mt-1">
+                <i class="fa-solid fa-university"></i>
+              </div>
+              <div>
+                <h4 class="text-base font-semibold text-gray-800">Bank Name</h4>
+                <p class="text-sm text-gray-600">Indian Overseas Bank</p>
+              </div>
+            </div>
+
+            <!-- account type -->
+            <div
+              class="flex items-start bg-white rounded-xl shadow-md p-4 border-l-4 border-purple-500 hover:shadow-lg transition duration-300"
+            >
+              <div class="text-purple-600 text-lg mr-3 mt-1">
+                <i class="fa-solid fa-wallet"></i>
+              </div>
+              <div>
+                <h4 class="text-base font-semibold text-gray-800">
+                  Account Type
+                </h4>
+                <p class="text-sm text-gray-600">Saving</p>
+              </div>
+            </div>
+            <!-- branch name -->
+            <div
+              class="flex items-start bg-white rounded-xl shadow-md p-4 border-l-4 border-purple-500 hover:shadow-lg transition duration-300"
+            >
+              <div class="text-purple-600 text-lg mr-3 mt-1">
+                <i class="fa-solid fa-code-branch"></i>
+              </div>
+              <div>
+                <h4 class="text-base font-semibold text-gray-800">
+                  Branch Name
+                </h4>
+                <p class="text-sm text-gray-600">
+                  GLA Engineering College, AJAHAI
+                </p>
+              </div>
+            </div>
+
+            <!-- address -->
+            <div
+              class="flex items-start bg-white rounded-xl shadow-md p-4 border-l-4 border-purple-500 hover:shadow-lg transition duration-300"
+            >
+              <div class="text-purple-600 text-lg mr-3 mt-1">
+                <i class="fa-solid fa-map-marker-alt"></i>
+              </div>
+              <div>
+                <h4 class="text-base font-semibold text-gray-800">
+                  Bank Address
+                </h4>
+                <p class="text-sm text-gray-600">
+                  Address: 17km Stone, NH-19,Mathura-Delhi Road, Mathura-281 406 (U.P.) INDIA
+                </p>
+              </div>
+            </div>
+
+            <!-- detail -->
+            <div
+              class="flex items-start bg-white rounded-xl shadow-md p-4 border-l-4 border-purple-500 hover:shadow-lg transition duration-300"
+            >
+              <div class="text-purple-600 text-lg mr-3 mt-1">
+                <i class="fa-solid fa-building-columns"></i>
+              </div>
+              <div>
+                <h4 class="text-base font-semibold text-gray-800">IFSC Code</h4>
+                <p class="text-sm text-gray-600">IOBA0001999</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- rules -->
+      <div class="animate-on-scroll opacity-0 translate-y-8">
+        <section>
+          <h2 class="text-2xl font-bold mb-4 text-center">
+            Guidelines &amp; Rules
+          </h2>
+          <div
+            class="h-1 bg-gradient-to-r from-pink-500 via-purple-500 to-indigo-500 w-32 mx-auto mb-6 rounded"
+          ></div>
+
+          <div
+            class="grid grid-cols-1 md:grid-cols-2 gap-8 text-gray-700 text-justify"
+          >
+            <!-- important -->
+            <div>
+              <h3 class="text-xl font-semibold mb-3">Important</h3>
+              <ul class="list-disc ml-5 space-y-2">
+                <li>
+                  At least one author per paper must register and present.
+                </li>
+                <li>
+                  Registration fees are non-refundable and non-transferable.
+                </li>
+                <li>Each registration allows presenting one paper only.</li>
+                <li>
+                  Offline fee includes access to sessions, kit, meals, and
+                  certificate.
+                </li>
+                <li>Online fee includes digital access and certificate.</li>
+                <li>
+                  Tutorial registration includes session access and certificate.
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <h3 class="text-xl font-semibold mb-3">Rules</h3>
+              <ul class="list-disc ml-5 space-y-2">
+                <li>
+                  Only full-time students qualify for student registration.
+                </li>
+                <li>Show valid student ID if registering as a student.</li>
+                <li>Official receipt will be provided at the venue.</li>
+                <li>No cancellation or refund after payment.</li>
+                <li>Authors must manage lodging and boarding on their own.</li>
+                <li>
+                  Send registration form,copyright, and camera-ready copy to <a href="mailto:ccis2026_pub@gla.ac.in" class="text-blue-600 underline">ccis2026_pub@gla.ac.in</a>
+                </li>
+                <li>
+                  For registration queries, email us at
+                  <a
+                    href="mailto:ccis2026@gla.ac.in"
+                    class="text-blue-600 underline"
+                  >
+                    ccis2026@gla.ac.in
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <div id="footer"></div>
+
+    <script>
+      fetch("./footer.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("footer").innerHTML = data;
+        });
+    </script>
+
+    <script>
+      fetch("./navbar.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("navbar").innerHTML = data;
+        });
+    </script>
+    <!-- <script>
+      fetch("./socialmedia.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("socialmedia").innerHTML = data;
+        });
+    </script> -->
+
+    <script src="../js_files/main.js"></script>
+    <script src="../js_files/intersection-reveal.js"></script>
+    <script src="../js_files/navbar.js"></script>
+  </body>
+</html>

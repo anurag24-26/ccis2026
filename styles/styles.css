@@ -1,0 +1,107 @@
+
+
+.hero-slide {
+  position: absolute;
+  inset: 0;
+}
+
+/* For gap-x-35  */
+.gap-x-35 {
+  column-gap: 8rem;
+}
+
+
+
+
+/* underline hover effect  */
+.nav-link {
+  position: relative;
+  transition: color 0.2s;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: rgb(37 99 235); 
+  transition: width 0.3s;
+}
+
+.nav-link:hover {
+  color: rgb(37 99 235);
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* active state equivalent to isActive */
+.nav-link.active {
+  color: rgb(37 99 235);
+}
+
+/* mobile active link */
+.mobile-nav-link.active {
+  color: rgb(37 99 235);
+}
+
+/* blur + glassmorphism  */
+.nav-scrolling {
+  backdrop-filter: blur(16px);
+  background-color: rgba(255, 255, 255, 0.3);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+
+/* for footer */
+footer .blur-2xl {
+  filter: blur(40px);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Scroll reveal */
+.animate-on-scroll {
+  transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+}
+
+.in-view {
+  opacity: 1 !important;
+  transform: scale(1) translateY(0) !important;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* travel */
+
+/* Simple zoom effect for hero image  */
+.zoom-img {
+  transition: transform 8s ease-out;
+}
+.zoom-img:hover {
+  transform: scale(1.05);
+}

@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CCIS 2026 - GLA University</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+<script>
+  // Load Slider from external file
+  fetch("./socialmedia.html")
+    .then(res => res.text())
+    .then(data => {
+      document.getElementById("socialmedia").innerHTML = data;
+
+      // ⭐ Now initialize slider AFTER it is added to DOM
+      initializeSlider();
+    });
+
+  function initializeSlider() {
+    const slides = document.querySelectorAll(".slide");
+    let index = 0;
+
+    setInterval(() => {
+      slides.forEach((s, i) => {
+        s.style.display = i === index ? "block" : "none";
+      });
+      index = (index + 1) % slides.length;
+    }, 3000);
+  }
+</script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+
+    <link rel="stylesheet" href="../styles/styles.css" />
+  </head>
+  <body class="bg-white">
+    <div id="navbar"></div>
+    <div id="socialmedia"></div>
+
+    <div class="pt-24 sm:pt-28">
+      <div
+        class="flex flex-wrap justify-center items-center gap-x-10 sm:gap-x-16 gap-y-5 py-4 px-2"
+        data-aos="zoom-in"
+      >
+       <img 
+  src="../assets/gla_logo.png" 
+  class="h-16 sm:h-20 object-contain"
+/>
+
+<img 
+  src="../assets/newlogo.jpg" 
+  class="h-16 sm:h-20 object-contain"
+/>
+
+      </div>
+
+      <div class="max-w-6xl mx-auto px-4 py-10 sm:py-14" data-aos="fade-up">
+        <h2
+          class="text-2xl sm:text-3xl md:text-4xl font-bold text-center mb-8 sm:mb-10 text-gray-800 relative inline-block"
+        >
+          CCIS Team Members
+          <span
+            class="block w-20 sm:w-24 h-1 bg-amber-500 mt-2 mx-auto rounded"
+          ></span>
+        </h2>
+
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6"
+        >
+          <div
+            class="bg-gradient-to-tr from-purple-200 to-purple-50 rounded-lg shadow-md p-4 text-center flex flex-col items-center"
+          >
+            <img
+              src="../assets/img/organisers/badri.jpg"
+              alt="Mr. Badri Pratap Singh"
+              title="Technical Program Chair"
+              name="Dr. Badri Narayan Subudhi"
+              desc="Associate Professor, IIT Jammu"
+              class="w-24 h-24 sm:w-28 sm:h-28 rounded-full object-cover border-4 border-indigo-400 shadow mb-4"
+            />
+            <h3 class="text-base sm:text-lg font-semibold mb-2">Mr. Badri Pratap Singh</h3>
+            <p class="text-xs sm:text-sm text-gray-600">
+              Associate Professor, IIT Jammu
+            </p>
+            <p class="text-xl sm:text-lg text-orange-600 font-bold pt-5">
+              Technical Program Chair
+            </p>
+          </div>
+
+          <div
+            class="bg-gradient-to-tr from-yellow-200 to-yellow-50 rounded-lg shadow-md p-4 text-center flex flex-col items-center"
+          >
+            <img
+              src="../assets/rajeev.jpg"
+              alt="Prof. Rajiv Tripathi"
+              title="Honorary General Chair"
+              name="Prof. Rajiv Tripathi"
+              desc="Vice Chancellor RGPV Bhopal"
+              class="w-24 h-24 sm:w-28 sm:h-28 rounded-full object-cover border-4 border-indigo-400 shadow mb-4"
+            />
+            <h3 class="text-base sm:text-lg font-semibold mb-2">Prof. Rajiv Tripathi</h3>
+            <p class="text-xs sm:text-sm text-gray-600">
+               Vice Chancellor RGPV Bhopal.
+            </p>
+            <p class="text-xl sm:text-lg text-orange-600 font-bold pt-5">
+              Honorary General Chair
+            </p>
+          </div>
+
+        <div class="bg-gradient-to-tr from-green-200 to-green-50 rounded-lg shadow-md p-4 text-center flex flex-col items-center">
+          <img src="../assets/img/organisers/varun.jpg" alt="Dr. Varun Kakar" title="Technical Program Chair"
+            name="Dr. Varun Kakar" desc="Assistant Professor, BTKIT Dwarahat, Uttarakhand"
+            class="w-24 h-24 sm:w-28 sm:h-28 rounded-full object-cover border-4 border-indigo-400 shadow mb-4" />
+          <h3 class="text-base sm:text-lg font-semibold mb-2">Dr. Varun Kakar</h3>
+          <p class="text-xs sm:text-sm text-gray-600">
+            Assistant Professor, BTKIT Dwarahat, Uttarakhand.
+          </p>
+          <p class="text-xl sm:text-lg text-orange-600 font-bold pt-5">
+            Technical Program Chair
+          </p>
+        </div>
+
+
+          <div
+            class="bg-gradient-to-tr from-pink-200 to-pink-50 rounded-lg shadow-md p-4 text-center flex flex-col items-center"
+          >
+            <img
+              src="../assets/img/organisers/mahesh.png"
+              alt="Dr. Maheshkumar H.Kolekar"
+              title="Publication Chair"
+              name="Dr. Maheshkumar H.Kolekar"
+              desc="Associate Professor, IIT Patna"
+              class="w-24 h-24 sm:w-28 sm:h-28 rounded-full object-cover border-4 border-indigo-400 shadow mb-4"
+            />
+            <h3 class="text-base sm:text-lg font-semibold mb-2">Dr. Maheshkumar H.Kolekar</h3>
+            <p class="text-xs sm:text-sm text-gray-600">
+              Associate Professor, IIT Patna
+            </p>
+            <p class="text-xl sm:text-lg text-orange-600 font-bold pt-5">
+              Publication Chair
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <section
+        class="max-w-7xl mx-auto px-4 py-10 sm:py-14 grid md:grid-cols-2 gap-10 md:gap-12 items-start"
+        data-aos="fade-up"
+      >
+        <div>
+          <h2
+            class="text-2xl sm:text-3xl font-bold mb-4 sm:mb-6 text-gray-800 relative inline-block"
+          >
+            About the Conference
+            <span
+              class="block w-16 sm:w-20 h-1 bg-indigo-500 mt-2 rounded"
+            ></span>
+          </h2>
+          <p
+            class="text-base sm:text-lg text-gray-700 leading-relaxed text-justify"
+          >
+            The 4<sup>th</sup> International Conference on
+            <strong
+              >Computational Intelligence &amp; Systems (CCIS 2026)</strong
+            >
+            aims to bring together researchers, academicians, and industry
+            experts to share their innovative ideas and research in the field of
+            computational intelligence.
+            <br /><br />
+            The conference includes keynotes, paper presentations, and
+            discussions on the latest advancements in
+            <strong>AI, Machine Learning, Data Science</strong>, and related
+            areas.
+          </p>
+        </div>
+
+        <div>
+          <h2
+            class="text-2xl sm:text-3xl font-bold mb-4 sm:mb-6 text-center text-gray-800 relative inline-block"
+          >
+            Important Dates
+            <span
+              class="block w-16 sm:w-20 h-1 bg-rose-500 mt-2 mx-auto rounded"
+            ></span>
+          </h2>
+
+          <div class="overflow-x-auto">
+            <table
+              class="w-full text-xs sm:text-sm md:text-base table-auto border border-gray-300 shadow-md rounded-lg"
+            >
+              <tbody class="text-center">
+                <tr class="bg-white">
+                  <td
+                    class="border px-3 sm:px-4 py-2 sm:py-3 font-medium text-gray-700"
+                  >
+                    Paper Submission Date
+                  </td>
+                  <td class="border px-3 sm:px-4 py-2 sm:py-3 text-gray-800">
+                    1 February 2026
+                  </td>
+                </tr>
+                <tr class="bg-gray-100">
+                  <td
+                    class="border px-3 sm:px-4 py-2 sm:py-3 font-medium text-gray-700"
+                  >
+                    Last Date of Paper Submission
+                  </td>
+                  <td class="border px-3 sm:px-4 py-2 sm:py-3 text-gray-800">
+                    30 July 2026
+                  </td>
+                </tr>
+                <tr class="bg-white">
+                  <td
+                    class="border px-3 sm:px-4 py-2 sm:py-3 font-medium text-gray-700"
+                  >
+                    Acceptance Notification
+                  </td>
+                  <td class="border px-3 sm:px-4 py-2 sm:py-3 text-gray-800">
+                    15 August 2026
+                  </td>
+                </tr>
+                <tr class="bg-gray-100">
+                  <td
+                    class="border px-3 sm:px-4 py-2 sm:py-3 font-medium text-gray-700"
+                  >
+                    Last Date of Registration
+                  </td>
+                  <td class="border px-3 sm:px-4 py-2 sm:py-3 text-gray-800">
+                    30 August 2026
+                  </td>
+                </tr>
+                <tr class="bg-white">
+                  <td
+                    class="border px-3 sm:px-4 py-2 sm:py-3 font-medium text-gray-700"
+                  >
+                    Camera Ready Submission
+                  </td>
+                  <td class="border px-3 sm:px-4 py-2 sm:py-3 text-gray-800">
+                    30 August 2026
+                  </td>
+                </tr>
+                <tr class="bg-gray-100">
+                  <td
+                    class="border px-3 sm:px-4 py-2 sm:py-3 font-medium text-gray-700"
+                  >
+                    Conference Dates
+                  </td>
+                  <td class="border px-3 sm:px-4 py-2 sm:py-3 text-gray-800">
+                    16-17 October 2026
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <div
+        class="max-w-7xl mx-auto grid justify-center sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 px-4 pb-10 sm:pb-16"
+      >
+        <div
+          class="w-full relative border p-5 sm:p-6 rounded-lg shadow-md hover:shadow-xl transition duration-300 bg-gradient-to-tr from-cyan-100 to-blue-50"
+        >
+          <div
+            class="absolute -top-4 left-4 bg-black text-white text-sm sm:text-lg font-bold px-3 py-1 rounded-full shadow"
+          >
+            01
+          </div>
+          <h3 class="text-lg sm:text-xl font-semibold mt-6 mb-3">
+            Department of ECE GLAU
+          </h3>
+          <p class="text-sm leading-relaxed">
+            Welcome to the Electronics and Communication Engineering Department
+            of GLA University, Mathura. We are proud of our long and rich
+            history of knowledge and skill, which has aided in the development
+            of corporate executives and entrepreneurs all over the world. Our
+            unwavering devotion to our students inspires them to learn, grow,
+            and lead in a stimulating intellectual and educational atmosphere.
+          </p>
+          <div class="mt-4 flex flex-col gap-2">
+            <a
+              href="https://www.gla.ac.in/academics/department-of-electronics-communication-engineering"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-block bg-white text-black px-4 py-2 rounded shadow hover:shadow-md hover:bg-gray-100 font-medium text-sm transition"
+            >
+              Know more
+            </a>
+          </div>
+        </div>
+
+        <div
+          class="w-full relative border p-5 sm:p-6 rounded-lg shadow-md hover:shadow-xl transition duration-300 bg-gradient-to-tr from-blue-200 to-blue-50"
+        >
+          <div
+            class="absolute -top-4 left-4 bg-black text-white text-sm sm:text-lg font-bold px-3 py-1 rounded-full shadow"
+          >
+            02
+          </div>
+          <h3 class="text-lg sm:text-xl font-semibold mt-6 mb-3">CCIS 2024</h3>
+          <p class="text-sm leading-relaxed">
+            CCIS 2024 is the latest edition of the International Conference on
+            Communication Control and Intelligent System. It will focus on
+            next-gen technologies in AI, IoT, and automation. Scholars and
+            industry experts will gather to share breakthroughs and foster
+            innovation.
+          </p>
+          <div class="mt-4 flex flex-col gap-2">
+            <a
+              href="https://ieeexplore.ieee.org/xpl/conhome/10931859/proceeding"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-block bg-white text-black px-4 py-2 rounded shadow hover:shadow-md hover:bg-gray-100 font-medium text-sm transition"
+            >
+              Conference Proceeding
+            </a>
+            <a
+              href="https://www.gla.ac.in/ccis2024/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-block bg-white text-black px-4 py-2 rounded shadow hover:shadow-md hover:bg-gray-100 font-medium text-sm transition"
+            >
+              Know more
+            </a>
+          </div>
+        </div>
+
+        <div
+          class="w-full relative border p-5 sm:p-6 rounded-lg shadow-md hover:shadow-xl transition duration-300 bg-gradient-to-tr from-pink-200 to-purple-50"
+        >
+          <div
+            class="absolute -top-4 left-4 bg-black text-white text-sm sm:text-lg font-bold px-3 py-1 rounded-full shadow"
+          >
+            03
+          </div>
+          <h3 class="text-lg sm:text-xl font-semibold mt-6 mb-3">CCIS 2016</h3>
+          <p class="text-sm leading-relaxed">
+            The International Conference on Communication Control and
+            Intelligent System (CCIS-2016) is to be organized to address various
+            issues to prosper the creation of intelligent solutions in future.
+            CCIS 2016 will no doubt be proven to be exciting and educative.
+          </p>
+          <div class="mt-4 flex flex-col gap-2">
+            <a
+              href="https://ieeexplore.ieee.org/xpl/conhome/7871273/proceeding"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-block bg-white text-black px-4 py-2 rounded shadow hover:shadow-md hover:bg-gray-100 font-medium text-sm transition"
+            >
+              Conference Proceeding
+            </a>
+            <a
+              href="https://www.gla.ac.in/ccis2016/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-block bg-white text-black px-4 py-2 rounded shadow hover:shadow-md hover:bg-gray-100 font-medium text-sm transition"
+            >
+              Know more
+            </a>
+          </div>
+        </div>
+
+        <div
+          class="w-full relative border p-5 sm:p-6 rounded-lg shadow-md hover:shadow-xl transition duration-300 bg-gradient-to-tr from-purple-200 to-green-50"
+        >
+          <div
+            class="absolute -top-4 left-4 bg-black text-white text-sm sm:text-lg font-bold px-3 py-1 rounded-full shadow"
+          >
+            04
+          </div>
+          <h3 class="text-lg sm:text-xl font-semibold mt-6 mb-3">CCIS 2015</h3>
+          <p class="text-sm leading-relaxed">
+            The International Conference on Communication Control and
+            Intelligent System (CCIS-2015) is to be organized to address various
+            issues to prosper the creation of intelligent solutions in future.
+          </p>
+          <div class="mt-4 flex flex-col gap-2">
+            <a
+              href="https://ieeexplore.ieee.org/xpl/conhome/7433555/proceeding"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-block bg-white text-black px-4 py-2 rounded shadow hover:shadow-md hover:bg-gray-100 font-medium text-sm transition"
+            >
+              Conference Proceeding
+            </a>
+            <a
+              href="https://www.gla.ac.in/ccis2015/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-block bg-white text-black px-4 py-2 rounded shadow hover:shadow-md hover:bg-gray-100 font-medium text-sm transition"
+            >
+              Know more
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <section
+        class="pt-16 sm:pt-24 pb-16 sm:pb-24 bg-gray-100 text-black px-4 sm:px-8 scroll-mt-32"
+        id="gla-about"
+      >
+        <h1 class="text-2xl sm:text-3xl md:text-4xl font-bold text-center mb-4">
+          About GLA University, Mathura, UP, INDIA
+        </h1>
+        <hr
+          class="w-16 sm:w-20 border-t-2 border-black mx-auto mb-10 sm:mb-12"
+        />
+
+        <div
+          class="flex flex-col lg:flex-row items-center max-w-6xl mx-auto gap-8 sm:gap-10 mb-12 sm:mb-16"
+        >
+          <div class="w-full lg:w-1/2">
+            <img
+              src="../assets/banner-end_1.png"
+              alt="GLA University"
+              class="rounded-lg shadow-lg w-full h-auto object-cover"
+            />
+          </div>
+
+          <div class="w-full lg:w-1/2">
+            <p class="text-base sm:text-lg leading-relaxed text-justify">
+              GLA University is one of the premier universities in India,
+              situated in Northern India. The university was established by our
+              present Chancellor, Shri Narayan Das Agrawal in 1998. The
+              chancellor envisioned GLA as a quality educational institution to
+              serve the higher education needs of the youth of the region and
+              beyond.
+              <br /><br />
+              The institute was accorded the status of the university under the
+              U.P. State Legislative Act of 2009 (UP Act 21 of 2010).
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="flex flex-col lg:flex-row-reverse items-center max-w-6xl mx-auto gap-8 sm:gap-10"
+        >
+          <div class="w-full lg:w-1/2">
+            <img
+              src="../assets/about-us2.jpg"
+              alt="GLA University"
+              class="rounded-lg shadow-lg w-full h-auto object-cover"
+            />
+          </div>
+
+          <div class="w-full lg:w-1/2">
+            <p class="text-base sm:text-lg leading-relaxed text-justify">
+              Recently the University was accredited with
+              <strong>A<sup>+</sup></strong> grade by NAAC. It spreads across
+              110 acres of land and is home to more than 12,000 students,
+              enrolled in a variety of professional courses. The campus is
+              well-equipped with modern infrastructure, including laboratories,
+              residential complexes, and recreational facilities. <br /><br />
+              The ubiquity of information technology and computer power can be
+              applied in many areas ranging from industrial production to
+              everyday life. Therefore, it is essential to develop better
+              understanding and design methodologies for large-scale pervasive
+              systems.
+              <br />
+              <a
+                href="https://www.gla.ac.in/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-block mt-4 bg-green-200 text-black px-4 py-2 rounded shadow hover:bg-green-300 transition text-sm sm:text-base"
+              >
+                Know more
+              </a>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <div id="footer"></div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script src="../js_files/main.js"></script>
+
+
+    <script>
+//            document.addEventListener("DOMContentLoaded", () => {
+//   fetch("./socialmedia.html")
+//     .then(res => res.text())
+//     .then(html => {
+//       document.getElementById("socialmedia").innerHTML = html;
+
+//       // Initialize slider here
+//       initSlider();
+//     });
+// });
+
+      fetch("./navbar.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("navbar").innerHTML = data;
+        });
+
+ 
+
+      fetch("./footer.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("footer").innerHTML = data;
+        });
+    </script>
+    <script src="../js_files/navbar.js"></script>
+  </body>
+</html>

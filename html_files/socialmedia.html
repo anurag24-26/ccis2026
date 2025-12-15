@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+
+    <link rel="stylesheet" href="../styles/styles.css" />
+    <title>CCIS Hero Slider</title>
+  </head>
+
+  <body class="bg-white">
+    <div class="w-full">
+      <div class="relative w-full overflow-hidden">
+        <!-- Social Icons Sidebar -->
+        <div
+          class="fixed top-1/2 -translate-y-1/2 left-0 z-50 flex flex-col gap-1 sm:gap-2"
+        >
+          <!-- FACEBOOK -->
+          <a
+            href="https://www.facebook.com/glauniv/"
+            target="_blank"
+            class="group flex items-center bg-blue-600 hover:bg-blue-700 text-white 
+                   pl-2 pr-1 py-2 rounded-r-full transition-all duration-300 overflow-hidden 
+                   w-8 sm:w-10 hover:w-36 sm:hover:w-40"
+          >
+            <span><i class="fa fa-facebook text-sm"></i></span>
+            <span
+              class="hidden sm:inline ml-2 opacity-0 group-hover:opacity-100 transition-opacity"
+              >Facebook</span
+            >
+          </a>
+
+          <!-- CONF -->
+          <a
+            href="https://internationalconferencealerts.com"
+            target="_blank"
+            class="group flex items-center bg-yellow-500 hover:bg-yellow-600 text-white 
+                   pl-2 pr-1 py-2 rounded-r-full transition-all duration-300 overflow-hidden 
+                   w-8 sm:w-10 hover:w-36 sm:hover:w-40"
+          >
+            <img
+              src="../assets/home.png"
+              class="w-4 h-4 object-contain"
+              alt="Conference"
+            />
+            <span
+              class="hidden sm:inline ml-2 opacity-0 group-hover:opacity-100 transition-opacity"
+              >Conference</span
+            >
+          </a>
+
+          <!-- INSTAGRAM -->
+          <a
+            href="https://www.instagram.com/glauniv/?hl=en"
+            target="_blank"
+            class="group flex items-center bg-pink-500 hover:bg-pink-600 text-white 
+                   pl-2 pr-1 py-2 rounded-r-full transition-all duration-300 overflow-hidden 
+                   w-8 sm:w-10 hover:w-36 sm:hover:w-40"
+          >
+            <i class="fa fa-instagram"></i>
+            <span
+              class="hidden sm:inline ml-2 opacity-0 group-hover:opacity-100 transition-opacity"
+              >Instagram</span
+            >
+          </a>
+
+          <!-- LINKEDIN -->
+          <a
+            href="https://in.linkedin.com/school/gla-university/"
+            target="_blank"
+            class="group flex items-center bg-blue-800 hover:bg-blue-900 text-white 
+                   pl-2 pr-1 py-2 rounded-r-full transition-all duration-300 overflow-hidden 
+                   w-8 sm:w-10 hover:w-36 sm:hover:w-40"
+          >
+            <i class="fa fa-linkedin"></i>
+            <span
+              class="hidden sm:inline ml-2 opacity-0 group-hover:opacity-100 transition-opacity"
+              >LinkedIn</span
+            >
+          </a>
+
+          <!-- EMAIL -->
+          <a
+            href="mailto:parc2024@gla.ac.in"
+            target="_blank"
+            class="group flex items-center bg-red-600 hover:bg-red-700 text-white 
+                   pl-2 pr-1 py-2 rounded-r-full transition-all duration-300 overflow-hidden 
+                   w-8 sm:w-10 hover:w-36 sm:hover:w-40"
+          >
+            <i class="fa fa-google"></i>
+            <span
+              class="hidden sm:inline ml-2 opacity-0 group-hover:opacity-100 transition-opacity"
+              >Email</span
+            >
+          </a>
+        </div>
+
+        <!-- HERO SLIDER -->
+        <div class="relative w-full h-[80vh] overflow-hidden" id="slider">
+
+          <!-- SLIDE 1 -->
+          <div class="hero-slide absolute inset-0 opacity-100 transition-opacity duration-700">
+            <img src="../assets/about-us2.jpg" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent"></div>
+            <div class="absolute inset-0 flex flex-col items-center justify-end pb-24 text-center text-white px-4">
+              <h1 class="text-3xl sm:text-5xl md:text-7xl font-extrabold text-amber-300 drop-shadow-lg">CCIS 2026</h1>
+              <p class="text-lg sm:text-2xl mt-2">4<sup>th</sup> International Conference</p>
+              <p class="text-lg sm:text-2xl mt-1">on Communication Control and Intelligent Systems</p>
+              <p class="text-base sm:text-xl mt-2">16-17 October, 2026</p>
+            </div>
+          </div>
+
+          <!-- SLIDE 2 -->
+          <div class="hero-slide absolute inset-0 opacity-0 transition-opacity duration-700">
+            <img src="../assets/banner-end_1.png" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent"></div>
+             <div class="absolute inset-0 flex flex-col items-center justify-end pb-24 text-center text-white px-4">
+              <h1 class="text-3xl sm:text-5xl md:text-7xl font-extrabold text-amber-300 drop-shadow-lg">CCIS 2026</h1>
+              <p class="text-lg sm:text-2xl mt-2">4<sup>th</sup> International Conference</p>
+              <p class="text-lg sm:text-2xl mt-1">on Communication Control and Intelligent Systems</p>
+              <p class="text-base sm:text-xl mt-2">16-17 October, 2026</p>
+            </div>
+          </div>
+
+          <!-- SLIDE 3 -->
+          <div class="hero-slide absolute inset-0 opacity-0 transition-opacity duration-700">
+            <img src="../assets/gla3.jpg" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent"></div>
+             <div class="absolute inset-0 flex flex-col items-center justify-end pb-24 text-center text-white px-4">
+              <h1 class="text-3xl sm:text-5xl md:text-7xl font-extrabold text-amber-300 drop-shadow-lg">CCIS 2026</h1>
+              <p class="text-lg sm:text-2xl mt-2">4<sup>th</sup> International Conference</p>
+              <p class="text-lg sm:text-2xl mt-1">on Communication Control and Intelligent Systems</p>
+              <p class="text-base sm:text-xl mt-2">16-17 October, 2026</p>
+            </div>
+          </div>
+
+          <!-- PREV -->
+          <button
+            id="prevBtn"
+            class="absolute top-1/2 left-4 sm:left-10 -translate-y-1/2 bg-white/20 hover:bg-white/30 
+                   backdrop-blur-md p-2 rounded-full shadow-lg z-10"
+          >
+            <img src="../assets/prev.png" class="w-6 sm:w-8" />
+          </button>
+
+          <!-- NEXT -->
+          <button
+            id="nextBtn"
+            class="absolute top-1/2 right-4 sm:right-10 -translate-y-1/2 bg-white/20 hover:bg-white/30 
+                   backdrop-blur-md p-2 rounded-full shadow-lg z-10"
+          >
+            <img src="../assets/next.png" class="w-6 sm:w-8" />
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDER JS -->
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const slides = document.querySelectorAll(".hero-slide");
+        const next = document.getElementById("nextBtn");
+        const prev = document.getElementById("prevBtn");
+        
+        let index = 0;
+        let auto;
+
+        const showSlide = (i) => {
+          slides.forEach((slide, n) => {
+            slide.style.opacity = n === i ? "1" : "0";
+          });
+        };
+
+        const nextSlide = () => {
+          index = (index + 1) % slides.length;
+          showSlide(index);
+        };
+
+        const prevSlide = () => {
+          index = (index - 1 + slides.length) % slides.length;
+          showSlide(index);
+        };
+
+        next.addEventListener("click", () => {
+          nextSlide();
+          resetAutoSlide();
+        });
+
+        prev.addEventListener("click", () => {
+          prevSlide();
+          resetAutoSlide();
+        });
+
+        const startAutoSlide = () => {
+          auto = setInterval(nextSlide, 4000);
+        };
+
+        const resetAutoSlide = () => {
+          clearInterval(auto);
+          startAutoSlide();
+        };
+
+        startAutoSlide();
+      });
+    </script>
+
+    <script src="../js_files/navbar.js"></script>
+  </body>
+</html>

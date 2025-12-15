@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CCIS 2026 – Speakers</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+<script>
+  // Load Slider from external file
+  fetch("./socialmedia.html")
+    .then(res => res.text())
+    .then(data => {
+      document.getElementById("socialmedia").innerHTML = data;
+
+      // ⭐ Now initialize slider AFTER it is added to DOM
+      initializeSlider();
+    });
+
+  function initializeSlider() {
+    const slides = document.querySelectorAll(".slide");
+    let index = 0;
+
+    setInterval(() => {
+      slides.forEach((s, i) => {
+        s.style.display = i === index ? "block" : "none";
+      });
+      index = (index + 1) % slides.length;
+    }, 3000);
+  }
+</script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+
+    <link rel="stylesheet" href="../styles/styles.css" />
+  </head>
+  <body class="bg-white">
+    <div id="navbar"></div>
+    <div id="socialmedia"></div>
+
+    <!-- speakers -->
+    <section id="speakers" class="py-24 bg-gray-300">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2
+          class="text-4xl font-bold text-center text-gray-800 mb-4"
+          data-aos="fade-up"
+        >
+          SPEAKERS
+        </h2>
+        <hr
+          class="w-20 mx-auto border-2 border-blue-500 mb-12"
+          data-aos="fade-up"
+        />
+
+        <div class="swiper speakers-swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="w-full p-2">
+                <div
+                  class="bg-white rounded-2xl shadow-xl p-6 text-center transition duration-500 hover:sm:scale-105 transform"
+                  data-aos="zoom-in-up"
+                  data-aos-delay="0"
+                >
+                  <div
+                    class="overflow-hidden rounded-full w-40 h-40 mx-auto mb-6 border-4 border-blue-200"
+                  >
+                    <img
+                      src="../assets/img/organisers/dummy.jpg"
+                      alt="To Be Announced"
+                      class="w-full h-full object-cover"
+                    />
+                  </div>
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="block text-xl font-semibold text-blue-600 hover:underline"
+                  >
+                    To Be Announced
+                  </a>
+                  <p class="text-sm text-gray-600 mt-2"></p>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="w-full p-2">
+                <div
+                  class="bg-white rounded-2xl shadow-xl p-6 text-center transition duration-500 hover:sm:scale-105 transform"
+                  data-aos="zoom-in-up"
+                  data-aos-delay="100"
+                >
+                  <div
+                    class="overflow-hidden rounded-full w-40 h-40 mx-auto mb-6 border-4 border-blue-200"
+                  >
+                    <img
+                      src="../assets/img/organisers/dummy.jpg"
+                      alt="To Be Announced"
+                      class="w-full h-full object-cover"
+                    />
+                  </div>
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="block text-xl font-semibold text-blue-600 hover:underline"
+                  >
+                    To Be Announced
+                  </a>
+                  <p class="text-sm text-gray-600 mt-2"></p>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="w-full p-2">
+                <div
+                  class="bg-white rounded-2xl shadow-xl p-6 text-center transition duration-500 hover:sm:scale-105 transform"
+                  data-aos="zoom-in-up"
+                  data-aos-delay="200"
+                >
+                  <div
+                    class="overflow-hidden rounded-full w-40 h-40 mx-auto mb-6 border-4 border-blue-200"
+                  >
+                    <img
+                      src="../assets/img/organisers/dummy.jpg"
+                      alt="To Be Announced"
+                      class="w-full h-full object-cover"
+                    />
+                  </div>
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="block text-xl font-semibold text-blue-600 hover:underline"
+                  >
+                    To Be Announced
+                  </a>
+                  <p class="text-sm text-gray-600 mt-2"></p>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="w-full p-2">
+                <div
+                  class="bg-white rounded-2xl shadow-xl p-6 text-center transition duration-500 hover:sm:scale-105 transform"
+                  data-aos="zoom-in-up"
+                  data-aos-delay="300"
+                >
+                  <div
+                    class="overflow-hidden rounded-full w-40 h-40 mx-auto mb-6 border-4 border-blue-200"
+                  >
+                    <img
+                      src="../assets/img/organisers/dummy.jpg"
+                      alt="To Be Announced"
+                      class="w-full h-full object-cover"
+                    />
+                  </div>
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="block text-xl font-semibold text-blue-600 hover:underline"
+                  >
+                    To Be Announced
+                  </a>
+                  <p class="text-sm text-gray-600 mt-2"></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- button -->
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-button-next"></div>
+
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+    </section>
+
+    <div id="footer"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+      // AOS init
+      AOS.init({ duration: 1000, once: true });
+
+      const heroSlides = document.querySelectorAll(".hero-slide");
+      let heroIndex = 0;
+      if (heroSlides.length > 0) {
+        setInterval(() => {
+          heroSlides[heroIndex].style.opacity = "0";
+          heroIndex = (heroIndex + 1) % heroSlides.length;
+          heroSlides[heroIndex].style.opacity = "1";
+        }, 4000);
+      }
+
+      // Swiper init
+      const swiper = new Swiper(".speakers-swiper", {
+        spaceBetween: 30,
+        slidesPerView: 1,
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+        breakpoints: {
+          640: { slidesPerView: 1 },
+          768: { slidesPerView: 2 },
+          1024: { slidesPerView: 3 },
+        },
+      });
+    </script>
+
+    <script>
+      fetch("./footer.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("footer").innerHTML = data;
+        });
+    </script>
+
+    <script>
+      fetch("./navbar.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("navbar").innerHTML = data;
+        });
+    </script>
+    <!-- <script>
+      fetch("./socialmedia.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("socialmedia").innerHTML = data;
+        });
+    </script> -->
+    <script src="../js_files/navbar.js"></script>
+  </body>
+</html>
